@@ -340,7 +340,3 @@ python main.py validate samples/nested_formulas.twb
 - Dashboard actions need manual configuration
 - Row-level security requires manual setup
 - Custom visuals (Gantt charts, etc.) may require marketplace alternatives
-
-## License
-
-MIT
